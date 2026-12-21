@@ -141,8 +141,8 @@
         <div class="detail-item">
           <h3>ANSYS Fluent Simulation</h3>
           <p>
-            Due to the limited student license I was working with, I could only run single phase ANSYS Fluent simulation 
-            with just under 1 million cells. Due to my limited cell count I had to carefully choose regions of the mesh to refine. 
+            Due to the student license I was working with, I could only run single phase ANSYS Fluent simulation 
+            with just under 1 million cells. Since I had a limited cell count I had to carefully choose regions of the mesh to refine. 
             I applied inflation layers along the orifice walls to account for boundary layer drag effects. This simulation was used to 
             extract a single phase (purely geometric) discharge coefficient. 
           </p>
@@ -152,7 +152,7 @@
           <h3>Custom Python Simulation</h3>
           <p>
             This single phase discharge coefficient was then used in a custom built Python simulation to produce an estimated mass flow rate. 
-            The simulation used the dyer two phase fluid flow model, as well as Pythons COOLPROP and Matplotlib libraries. The amount of injector 
+            The simulation used the Dyer two phase fluid flow model, as well as Pythons COOLPROP and Matplotlib libraries. The amount of injector 
             orifices needed were then determined to obtain the goal mass flow rate of 2.546kg/s of nitrous oxide. 
           </p>
         </div>
@@ -196,13 +196,17 @@
       <div class="section-copy">
         <p>
           This project helped me connect theory, simulation, and manufacturing. A major lesson was
-          that injector design is not just a calculation problem, and that the final geometry also depends on
-          available tools, tolerances, testing constraints, and how the part fits into the larger system.
+          the importance of validating your models with real world test data. My first design of this injector
+          did not match my predictions, as the orifices had an insufficient L/D to cause cavitation. This was
+          addressed by increasing the insert thickness, as cavitation induced choking was determined to be optimal
+          in order to reduce feed system coupling instabilities. 
         </p>
 
         <p>
-          This project will fly on QRET's Persistance 3 hybrid rocket engine this summer at Launch Canada as part of our 
-          rocket Chimera, hopefully achieving an elevation of over 20,000 feet. 
+          This project as built to fly on QRET's Persistance IV hybrid rocket engine at Launch Canada as part of the 
+          rocket Chimera. Unfortunately due to avionics issues Chimera never flew, but I was able to translate
+          the lessons I learned designing this injector to my new role as the Propulsion-Motor lead, where I am
+          now responsible for overseeing design of the entire hybrid motor. 
         </p>
       </div>
     </section>

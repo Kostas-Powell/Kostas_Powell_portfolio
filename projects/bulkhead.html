@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kostas Powell | Hybrid Rocket Injector Bulkhead</title>
+
+  <link rel="stylesheet" href="../project-detail.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="name" href="../index.html">Kostas Powell</a>
+
+    <nav>
+      <a href="../index.html">Main</a>
+      <a class="active" href="../projects.html">Projects</a>
+      <a href="../assets/resume.pdf" target="_blank">Resume</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="project-hero">
+      <a class="back-link" href="../projects.html">← Back to projects</a>
+
+      <p class="eyebrow">October 2026</p>
+
+      <h1>Hybrid Rocket Injector Bulkhead</h1>
+
+      <p class="project-subtitle">
+        Propulsion design, CAD, FEA, bolted joint and o-ring gland calculations, CFD, GD&T. 
+      </p>
+
+      
+    </section>
+
+    <section class="hero-image-section">
+      <img src="..\assets\Iso and Section Composite.png" alt="CAD of Injector Bulkhead">
+    </section>
+
+    <section class="project-section two-column">
+      <div>
+        <p class="eyebrow">Overview</p>
+        <h2>What this project was about.</h2>
+      </div>
+
+      <div class="section-copy">
+        <p>
+          This solo project was part of the design of Persistence V a hybrid motor built for 
+          the Queen's Rocket Engineering Team's 2027 Launch Canada competition rocket. This component serves as 
+          the upper bulkhead of the combustion chamber, and holds the interchangeable injector inserts. 
+          The bulkhead also interfaces with the combustion chamber, coaxial valve, fin can, and thrust transfer bars. 
+          It also supports mounting for two pressure transducers, one in the preinjector region, and one in the combustion chamber. 
+        </p>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <p class="eyebrow">Goals</p>
+      <h2>Design philosophy.</h2>
+
+      <div class="process-grid">
+        <div class="process-step">
+          <span>01</span>
+          <h3>Mass</h3>
+          <p>Minimize mass, as this component will fly in a rocket.</p>
+        </div>
+
+        <div class="process-step">
+          <span>02</span>
+          <h3>Interfacing</h3>
+          <p>Improve interfacing with other components it connects to.</p>
+        </div>
+
+        <div class="process-step">
+          <span>03</span>
+          <h3>Fluid Flow</h3>
+          <p>Improve fluid flow conditions in the injector inlet and precombustion chamber.</p>
+        </div>
+
+        <div class="process-step">
+          <span>03</span>
+          <h3>Valve</h3>
+          <p>Support connection with a new coaxial oxidizer valve design.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <section class="project-section">
+      <p class="eyebrow">Images / CAD / Analysis</p>
+      <h2>Project visuals.</h2>
+
+      <div class="image-grid">
+        <figure>
+          <img src="..\assets\bulkhead-valve.png" alt="Injector analysis image">
+          <figcaption>Bulkhead and Valve Assembly.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="..\assets\bulkhead-fea.png" alt="Injector analysis image">
+          <figcaption>ANSYS Mechanical FEA.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="../assets/bulkhead-3d.jpg" alt="Injector manufacturing or test image">
+          <figcaption>3d Print Of Bulkhead For Prototyping.</figcaption>
+        </figure>
+      </div>
+
+      <div class="image-grid-one">
+        <figure>
+          <img src="..\assets\bulkhead-drawing.png" alt="Injector analysis image">
+          <figcaption>Bulkhead GD&T Drawing.</figcaption>
+        </figure>
+      </div>
+
+    </section>
+
+    <section class="project-section two-column">
+      <div>
+        <p class="eyebrow">Technical Work</p>
+        <h2>Things I worked on to complete this project.</h2>
+      </div>
+
+      <div class="detail-list">
+
+        <div class="detail-item">
+          <h3>CAD and GD&T</h3>
+          <p>
+            The component was designed in SolidWorks, with detailed GD&T drawings produced for outside manufacturing on
+            a 5-axis CNC mill. Due to it having so many integration points, I had to make many design decisions pertaining
+            to the connecting components like the thrust transfer bars, fin can, injector inserts, and coaxial valve. 
+          </p>
+        </div>
+
+        <div class="detail-item">
+          <h3>ANSYS FEA and CFD</h3>
+          <p>
+            Both FEA and CFD were preformed in ANSYS to evaluate this component. FEA was done to verify the bulkhead could withstand
+            the internal pressures and axial thrust transfer loads, and CFD was used to optimize the flow path within the inlet and 
+            precombustion chamber regions. 
+          </p>
+        </div>
+
+        <div class="detail-item">
+          <h3>Bolted Joint and O-ring Gland Calculation</h3>
+          <p>
+            Hand calculations were done in order to size the bolted joints and O-ring glands. O-ring sizing was done according to 
+            SAE-AS568 standards, and mounting for the pressure transducers were done through SAE J1926-1 ports. 
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="project-section two-column">
+      <div>
+        <p class="eyebrow">Major Changes</p>
+        <h2>Improvements On The Previous Design.</h2>
+      </div>
+
+      <div class="detail-list">
+
+        <div class="detail-item">
+          <p>
+            Two main improvement were integrated into this new bulkhead design. Firstly the PTFE seal with the valve was moved 
+            from before the bulkhead, to on the injector insert. In the old design this PTFE seal sat in the middle of the oxidizer 
+            flowpath, before the injector bulkhead inlet. This required an additional component to be mounted between the valve and bulkhead, 
+            increasing mass, and also caused pressure losses due to the oxidizer needing to flow around a blunt body. The solution was the 
+            move this seal directly onto the injector insert, saving mass and reducing pressure losses. 
+
+          </p>
+            <br>
+          <p>
+            Another improvement was recessing the injector insert into the bulkhead. Although this increased mass from the previous design, 
+            it was determined that this configuration was advantageous, as it prevented precombustion recirculation from reaching the injector face. 
+            This effect had previously caused charring and melting on the injector face. 
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="project-section two-column">
+      <div>
+        <p class="eyebrow">Reflection</p>
+        <h2>What I learned.</h2>
+      </div>
+
+      <div class="section-copy">
+        <p>
+          This project helped me learn to design a component to interface within a larger assembly. I learned how to
+          take many different, and sometimes conflicting requirements into consideration. This component is currently being 
+          manufactured, and will be put through hydrostatic, coldflow, and hotfire testing starting in January, with the goal of flying it
+          as part of QRET's 2027 Launch Canada competition rocket to 20,000+ feet. 
+        </p>
+      </div>
+    </section>
+
+    
+  </main>
+
+  <footer class="bottom-contact">
+    <div class="bottom-contact-inner">
+      <p>Made by Kostas Powell with HTML and CSS</p>
+
+      <div class="bottom-links">
+        <a href="mailto:powell.kostas@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/kostas-powell-b218aa330" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
