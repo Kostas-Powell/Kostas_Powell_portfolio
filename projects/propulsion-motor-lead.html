@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kostas Powell | Propulsion-Motor Lead</title>
+
+  <link rel="stylesheet" href="propulsion-motor-lead.css" />
+</head>
+
+
+<body>
+  <header class="topbar">
+    <a class="name" href="../index.html">Kostas Powell</a>
+
+    <nav>
+      <a href="../index.html">Main</a>
+      <a class="active" href="../projects.html">Projects</a>
+      <a href="../assets/resume.pdf" target="_blank">Resume</a>
+    </nav>
+  </header>
+
+  <main class="page">
+
+
+    <section class="project-hero">
+      <a class="back-link" href="../projects.html">← Back to projects</a>
+
+      <p class="eyebrow">May 2026 — Present</p>
+
+      <h1>Propulsion-Motor Lead</h1>
+
+      <p class="project-subtitle">
+        Leading the design of a hybrid rocket engine for the Queen's Rocket Engineering Team's 2027 Launch Canada competition rocket.
+      </p>
+
+      <div class="section-links">
+        <a href="#motor-design">Motor design</a>
+        <a href="#injector-bulkhead">Injector bulkhead</a>
+        <a href="#comet">COMET</a>
+        <a href="#other-projects">Other projects</a>
+        <a href="#upcoming">Upcoming</a>
+      </div>
+    </section>
+
+    <section class="hero-image-section">
+      <img src="../assets/hotfire.png" alt="Hotfire test of a QRET hybrid rocket motor">
+    </section>
+
+    <section class="project-section two-column">
+      <div>
+        <p class="eyebrow">Overview</p>
+        <h2>What I'm leading.</h2>
+      </div>
+
+      <div class="section-copy">
+        <p>
+          In May of 2026 I became the Propulsion-Motor Lead for the Queen's Rocket Engineering Team, which put me in
+          charge of the design of our hybrid rocket motor. I oversee a budget of $8,000 and a subteam of over 30
+          people. We are designing towards 18,000N⋅s of impulse with a 4,358N average liquid region thrust, using ABS
+          and N2O as our propellants. The motor will fly on our 2027 Launch Canada competition rocket in August 2027,
+          to a predicted apogee of over 20,000ft.
+        </p>
+
+        <p>
+          The subteam is split into 10 projects, covering the injector, fuel grain, nozzle, mechanical, ablatives,
+          mixing plate, oxidizer blowdown, spincasting, data analysis, and LIDAR scanning. Each week I plan the
+          subteam meetings, oversee the progress of each project, and work with the groups to make sure their parts
+          will integrate with each other. I also write design reports, keep the rest of the QRET exec updated on the
+          motor, and present our progress at integration meetings.
+        </p>
+
+        <p>
+          I assist with and oversee every project on the motor, but the ones below are where I have contributed the
+          most.
+        </p>
+      </div>
+    </section>
+
+    <section class="project-section topic" id="motor-design">
+      <div class="topic-head">
+        <p class="eyebrow">Propulsion</p>
+        <h2>Motor design.</h2>
+      </div>
+
+      <div class="topic-copy">
+        <div class="section-copy">
+          <p>
+            Persistence V is our 2027 hybrid rocket motor, with a target liquid burn time of around 3.5 seconds. The
+            biggest changes from Persistence IV are a higher impulse, a better tuned O/F ratio, and a lower mass.
+          </p>
+
+          <p>
+            We are increasing the central bore of the fuel grain, which shifts the O/F ratio closer to optimal and
+            leaves less unburnt fuel at the end of the burn. We are also using CFD to look into residence time and
+            mixing, in order to cut down the large postcombustion chamber and save mass. Finally we decided to target
+            an oxidizer tank pressure of 600 PSI instead of 800 PSI. This required us to lower our chamber pressure,
+            but it means we can use thinner walls on the oxidizer tank, and fit more oxidizer in the same volume since
+            liquid nitrous oxide is denser at lower pressures.
+          </p>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-item">
+            <h3>General layout</h3>
+            <p>
+              The oxidizer enters through the injector bulkhead and injector, then passes through a precombustion
+              chamber, the helical fuel grain, a mixing plate, a postcombustion chamber, and out the nozzle. The
+              casing is 6061-T6 aluminum with a 140mm outer diameter, and was 660mm long on Persistence IV. The
+              bulkhead and the nozzle retainer are bolted into the casing and sealed with O-rings. XX paper phenolic
+              tubes fit around the fuel grain and the other components, which protects the aluminum from the heat.
+            </p>
+<br>
+            <p>
+              The nozzle group is designing the nozzle contour with the method of characteristics, and we plan to cut
+              it to under half of its full length to save mass. From our estimates, even a third of the full length loses less than
+              3% of the thrust. The final geometry has not been chosen yet.
+            </p>
+          </div>
+
+          <div class="detail-item">
+            <h3>ABS and N2O</h3>
+            <p>
+              ABS is what the team has used on past motors, and we can 3D print it at 100% infill with the twisted
+              port already in the part. We are targeting an O/F ratio between 6 and 8, compared to 8 to 12 on
+              Persistence IV, which is closer to where NASA CEA predicts our peak specific impulse. The main
+              limitation of ABS is how slowly it regresses, so I am also building the infrastructure for us to switch
+              to paraffin in the future.
+            </p>
+          </div>
+
+          <div class="detail-item">
+            <h3>Helical grain and swirling oxidizer</h3>
+            <p>
+              The injector holes are drilled at an angle so the oxidizer enters the chamber already swirling, and I
+              matched the twist of the fuel grain to line up with that swirl. This increases turbulence at the surface
+              of the fuel, which increases the regression rate. On the Persistence IV hotfire, the fuel regressed at
+              1.8 times the rate of our old geometry without the twist.
+            </p>
+<br>
+            <p>
+              For Persistence V we are comparing axial andconical injection in ANSYS Fluent to improve the precombustion chamber, 
+              and are also looking into tapering the grain to maintain swirl better. We have not hotfired this version yet, 
+              so these changes still need to be tested.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-side">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span>Hybrid Propulsion</span>
+          <span>Team Leadership</span>
+          <span>System Integration</span>
+          <span>CAD</span>
+          <span>ANSYS Fluent</span>
+          <span>NASA CEA</span>
+          <span>Python</span>
+        </div>
+
+      
+      </div>
+
+      <div class="topic-media">
+        <div class="image-grid-one">
+          <figure>
+            <img class="natural" src="../assets/motor.png" alt="Blueprint style drawing of the full motor assembly with a section view showing the helical grain">
+            <figcaption>Motor Assembly and Section View.</figcaption>
+          </figure>
+        </div>
+
+        <div class="image-grid">
+          <figure>
+            <img src="../assets/helical-grain.png" alt="Section view of the helical ABS fuel grain">
+            <figcaption>Helical ABS Fuel Grain.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/swirl-cfd.png" alt="CFD pathlines of swirling oxidizer from conical injection">
+            <figcaption>CFD Of Swirling Oxidizer Flow.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/nozzle-cfd.png" alt="Mach number contours through the full length nozzle">
+            <figcaption>CFD Of The Full Length MOC Nozzle.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== INJECTOR BULKHEAD ==================== -->
+
+    <section class="project-section topic" id="injector-bulkhead">
+      <div class="topic-head">
+        <p class="eyebrow">Mechanical Design</p>
+        <h2>Injector bulkhead.</h2>
+      </div>
+
+      <div class="topic-copy">
+        <div class="section-copy">
+          <p>
+            The injector bulkhead is the upper bulkhead of the combustion chamber, and it holds the interchangeable
+            injector inserts. This was a solo project, which I took from the first CAD through to the manufacturing
+            drawings.
+          </p>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-item">
+            <h3>Key design decisions</h3>
+            <p>
+              The bulkhead has to interface with the combustion chamber, coaxial valve, fin can, and thrust transfer
+              bars, and it also holds two pressure transducers. On the previous design the PTFE valve seal sat in the
+              middle of the oxidizer flow path. I moved this seal onto the injector insert, which saved mass and
+              reduced the predicted pressure loss through the valve by 74%.
+            </p>
+<br>
+            <p>
+              I also recessed the injector insert into the bulkhead. This added some mass, but it keeps recirculating
+              gas in the precombustion chamber from reaching the injector face, which had caused charring and melting
+              on the previous design.
+            </p>
+          </div>
+
+          <div class="detail-item">
+            <h3>Analysis and status</h3>
+            <p>
+              I used ANSYS FEA to verify that the bulkhead could withstand the internal pressure and thrust loads, and
+              CFD to improve the flow path. I sized the bolted joints and O-ring glands with hand calculations. The
+              bulkhead is currently being manufactured, and will go through hydrostatic, coldflow, and hotfire testing
+              starting in January.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-side">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span>SolidWorks</span>
+          <span>GD&amp;T</span>
+          <span>ANSYS FEA</span>
+          <span>ANSYS CFD</span>
+          <span>Bolted Joints</span>
+          <span>O-ring Glands</span>
+          <span>Design for Manufacturing</span>
+        </div>
+
+        <a class="writeup-link" href="bulkhead.html">Full bulkhead write-up →</a>
+      </div>
+
+      <div class="topic-media">
+        <div class="image-grid">
+          <figure>
+            <img class="contain" src="../assets/Iso%20and%20Section%20Composite.png" alt="CAD of the injector bulkhead in isometric and section view">
+            <figcaption>Bulkhead Isometric and Section View.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/bulkhead-valve.png" alt="Section view of the bulkhead assembled with the coaxial valve">
+            <figcaption>Bulkhead and Valve Assembly.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/bulkhead-fea.png" alt="ANSYS stress plot of the injector bulkhead">
+            <figcaption>ANSYS Mechanical FEA.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== COMET ==================== -->
+
+    <section class="project-section topic" id="comet">
+      <div class="topic-head">
+        <p class="eyebrow">Software and Data</p>
+        <h2>COMET.</h2>
+        <p class="topic-fullname">Combustion Optimization and Motor Evaluation Tool</p>
+      </div>
+
+      <div class="topic-copy">
+        <div class="section-copy">
+          <p>
+            COMET is a Python tool for simulating our motor and analyzing our coldflow and hotfire data. It is a joint
+            project with the launch control subteam, who handle the avionics, data acquisition, and propulsion
+            electronics. I am in charge of the physics and simulation, which currently runs as its own Python script
+            and will be added into the COMET repo soon.
+          </p>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-item">
+            <h3>Why data analysis is a focus this year</h3>
+            <p>
+              Last year our fill load cell was unreliable, and a lack of data informed decisions contributed to a combustion
+              chamber failure in a June 2026 Hotfire. Because of this I made data analysis a focus of the subteam this year, so that the
+              results of each coldflow and hotfire can inform our design.
+            </p>
+          </div>
+
+          <div class="detail-item">
+            <h3>Simulating the motor</h3>
+            <p>
+              My simulation models the full burn, starting from the oxidizer tank blowdown. It uses the Dyer model for
+              two phase flow through the injector, CoolProp for the nitrous oxide properties, and NASA CEA for the
+              combustion, and it steps the shape of the fuel port outwards as it burns. The outputs are thrust,
+              chamber pressure, and O/F ratio over time.
+            </p>
+<br>
+            <p>
+              I ran it at two tank pressures, since Launch Canada requires both a high and a low pressure test. The
+              results influenced our decision to go to a lower ox tank, with a goal of around 600 PSI. The
+              simulation still assumes 100% combustion efficiency, so the next step is comparing it to hotfire data
+              and correcting for that.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-side">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span>Python</span>
+          <span>Numerical Methods</span>
+          <span>Data Analysis</span>
+          <span>CoolProp</span>
+          <span>NASA CEA</span>
+          <span>GitHub</span>
+        </div>
+
+        <span class="writeup-link pending">Full write-up coming soon</span>
+        <a class="writeup-link" href="https://github.com/Queens-Rocket-Engineering-Team/mtr-comet" target="_blank" rel="noopener noreferrer">Github Repo Link <br>(has not been updated with my simulation code yet) →</a>
+      </div>
+
+      <div class="topic-media">
+        <div class="image-grid">
+          <figure>
+            <img src="..\assets\fuel-regression.png" alt="Image of simulated fuel grain face regression">
+            <figcaption>Fuel Grain Face Regression.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="..\assets\comet-test-data.png" alt="Injector Cd's fit to test data">
+            <figcaption>Fitting of injector Cd's.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/comet-thrust.png" alt="Simulated thrust over time at 600 and 650 psig tank pressure">
+            <figcaption>Simulated Thrust.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==================== OTHER PROJECTS ==================== -->
+
+    <section class="project-section topic" id="other-projects">
+      <div class="topic-head">
+        <p class="eyebrow">Research and Development</p>
+        <h2>Other projects.</h2>
+      </div>
+
+      <div class="topic-copy">
+        <div class="section-copy">
+          <p>
+            Spincasting, LIDAR scanning, and homemade ablatives were all my ideas for the subteam to work on this
+            year. I supervise these projects and do my share of the design work on each of them, but unlike the
+            bulkhead they are group projects, and other members have taken on a lot of the design as well.
+          </p>
+        </div>
+
+        <div class="detail-list">
+          <div class="detail-item">
+            <h3>Spincasting</h3>
+            <p>
+              Paraffin regresses much faster than ABS, but it needs to be cast instead of printed. We are building a
+              setup that spins the combustion chamber casing at up to 1500 RPM while the melted wax cools, so that it
+              hardens against the wall and leaves a port down the middle. It uses a welded steel square tubing frame
+              and a CNC spindle motor.
+            </p>
+<br>
+            <p>
+              I have been reviewing the design and calculations and working on the casting procedure, and I am
+              supervising and helping build the setup. The detailed CAD is done and the materials are ordered, so
+              manufacturing starts right away in the new year. If our budget allows, the goal is to fire a paraffin
+              test motor this season.
+            </p>
+          </div>
+
+          <div class="detail-item">
+            <h3>LIDAR scanning</h3>
+            <p>
+              Until now we have measured regression by weighing the fuel grain before and after a hotfire, which only
+              gives us one average number. We tried using calipers, but they could not measure the complex finned
+              geometry. To fix this we are building a scanner that uses servomotors and an Arduino to move and spin a
+              LIDAR sensor inside the burnt grain.
+            </p>
+<br>
+            <p>
+              This gives us a 3D model of the grain, so we can accurately see how the regression changes along its
+              length and use that to improve our simulation. Assembly of the scanner has begun.
+            </p>
+          </div>
+
+          <div class="detail-item">
+            <h3>Homemade ablatives</h3>
+            <p>
+              The phenolic tubes that protect our casing are expensive, so we are developing our own ablative liner to
+              replace them. Our recipes are modified versions of NASA's Avcoat, along with an alternative based on
+              Half Cat Rocketry's ablative.
+            </p>
+<br>
+            <p>
+              I am helping with creating the recipes, manufacturing, and testing. Small scale layups have begun, and
+              the samples will be tested with an oxygen torch before we decide if one can replace the phenolic.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topic-side">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span>Project Supervision</span>
+          <span>Mechanical Design</span>
+          <span>Manufacturing</span>
+          <span>Arduino</span>
+          <span>LIDAR</span>
+          <span>Ablative Materials</span>
+          <span>Paraffin Fuel Grains</span>
+        </div>
+      </div>
+
+      <!--
+        Add these three photos to /assets, then delete this comment's opening and closing lines to show them.
+
+      <div class="topic-media">
+        <div class="image-grid">
+          <figure>
+            <img src="../assets/spincast-cad.png" alt="CAD of the spincasting setup">
+            <figcaption>Spincasting Setup CAD.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/lidar-scanner.jpg" alt="LIDAR fuel grain scanner being assembled">
+            <figcaption>LIDAR Fuel Grain Scanner.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="../assets/ablative-layup.jpg" alt="Small scale ablative layup">
+            <figcaption>Small Scale Ablative Layup.</figcaption>
+          </figure>
+        </div>
+      </div>
+      -->
+    </section>
+
+
+    <!-- ==================== CONCLUSION / UPCOMING ==================== -->
+
+    <section class="project-section" id="upcoming">
+      <div class="two-column">
+        <div>
+          <p class="eyebrow">Conclusion</p>
+          <h2>What comes next.</h2>
+        </div>
+
+        <div class="section-copy">
+          <p>
+            Persistence V is still in the design phase, and the design cannot be finalized until we have coldflow data
+            for the new injector. The injector bulkhead is already being manufactured.
+          </p>
+
+          <p>
+            The main thing I have learned from leading this subteam is that giving people ownership of a project is
+            the best way to help them learn. I try to give members a part of the motor that is theirs, and then review
+            their work and help when they get stuck instead of doing it for them.
+          </p>
+
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step">
+          <span>From January 2027</span>
+          <h3>Coldflow</h3>
+          <p>
+            We will measure the mass flow and discharge coefficient of the new injector using CO2, then use the
+            results to tune our injector model and choose the final number of holes.
+          </p>
+        </div>
+
+        <div class="process-step">
+          <span>After Coldflow</span>
+          <h3>Hotfire</h3>
+          <p>
+            Two hotfires are planned, with a third if the paraffin test motor goes ahead. The goal is to accurately
+            match our models, with enough thrust and impulse to be ready for rocket integration.
+          </p>
+        </div>
+
+        <div class="process-step">
+          <span>August 2027</span>
+          <h3>Launch Canada</h3>
+          <p>
+            Persistence V will fly on our competition rocket to a predicted apogee of over 20,000ft.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bottom-contact">
+    <div class="bottom-contact-inner">
+      <p>Made by Kostas Powell with HTML and CSS</p>
+
+      <div class="bottom-links">
+        <a href="mailto:powell.kostas@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/kostas-powell-b218aa330" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
